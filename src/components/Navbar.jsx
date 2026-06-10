@@ -3,6 +3,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 
+import DropSectionButton from "./DropSectionButton";
+
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,6 +31,7 @@ const Navbar = () => {
           >
             {isOpen ?<XIcon />  :<MenuIcon /> }
           </button>
+          <DropSectionButton v1={"Default"} v2={"Retro"} v3={"Cyberpunk"} v4={"Valentine"} v5={"Aqua"} />
           <Link className=" border-3 rounded-2xl px-4 py-1 hover:bg-white hover:text-black " to={"/login"}>Login</Link>
           <Link className=" border-3 rounded-2xl px-4 py-1 hover:bg-white hover:text-black" to={"/signup"}>SignUp</Link>
         </div>
@@ -49,4 +52,4 @@ const Navbar = () => {
 
 export default Navbar;
 
-// 1 baje motor band
+
