@@ -2,7 +2,7 @@ import React from 'react'
 
 const Protectpdf = () => {
   return (
-    <div>Protectpdf</div>
+    <div>Coming Soon</div>
   )
 }
 

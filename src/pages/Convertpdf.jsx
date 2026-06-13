@@ -2,7 +2,7 @@ import React from 'react'
 
 const Convertpdf = () => {
   return (
-    <div>Convertpdf</div>
+    <div>Coming Soon</div>
   )
 }
 
